@@ -3,7 +3,7 @@ Dès le début de mes études supérieur, j'ai eu envie de mettre en place un se
 Pour faire cela, j'ai dû changer l'OS du PC en passant d'un Windows vers un Ubuntu server à l'aide d'une clé USB. Cependant, je me suis rapidement rendu compte que le PC allait rapidement manquer de puissance du coup j'ai choisi d'utiliser Docker au lieu d'un hyperviseur (machine virtuelle).
 
 ## Avantages de ce PC
-- **Pas de fichier :** je n'ai presque pas utilisé Ce PC donc je ne risque pas de perdre des données
+- **Pas de fichier :** je n'ai presque pas utilisé Ce PC donc je ne risque pas de perdre des données importante
 - **OS utilisé :** pour faire ce projet, j'ai utilisé l'OS Ubuntu Server, Cela m'a permit d'avoir un OS gratuit, open source et connue (avec beaucoup de documentation)
 - **Portabilité :** c'est un PC portable, si je le veux je peux facilement le déplacer
 - **Sur batterie :** c'est un PC portable, il dispose donc d'une batterie

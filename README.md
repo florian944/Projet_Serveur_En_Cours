@@ -16,10 +16,12 @@ Pour faire cela, j'ai dû changer l'OS du PC en passant d'un Windows vers un Ubu
 - **Mémoire limité :** mémoire faible, dans le futur il y aura besoin de l'augmenter ou trouver une autre solution
 
 ## Topologie du réseau
-Le projet serveur état toujour en cours de développement, le schéma ci-dessous représentant la topologie du réseau sera donc amené à évoluer. Cependant, à ce jour, mon réseau est construit sous cette forme.  
+Le projet serveur état toujours en cours de développement, le schéma ci-dessous représentant la topologie du réseau sera donc amené à évoluer. Cependant, à ce jour, mon réseau est construit sous cette forme.  
 <img width="1262" height="542" alt="TopologieRéseau" src="https://github.com/user-attachments/assets/600c26ec-0933-454f-8ace-d0b3d2157230" />
 > TopologieRéseau
 
+## Assistance
+Au cours de ce projet, pour faciliter la mise en place de mon réseau, j'ai été amené à utiliser l'IA. Cette utilisation a cependant été faite dans le cadre de recherches d'informations, d'assistance sur des éléments compliqués ou demandant beaucoup de temps. 
 
 ## Organisation du repository
 

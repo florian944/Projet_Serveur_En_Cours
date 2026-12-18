@@ -60,11 +60,12 @@ Projet_Serveur/
     │       └── EntréeX/                 # Fichiers 3D (en .stl avec "X" le numéro du boîtier)
     │   ├── Mosquitto/                   # Fichiers relié à la création et à la configuration de mosquitto
     │   ├── NodeRed/                     # Fichiers relié à la création et à la configuration de NodeRed + Flows et nodes exportés
-    │   └── web/                         # Fichiers relié à la création et à la configuration de la/les pages web
+    │   └── Grafana/                     # Pas encore mis en place mais prévue pour afficher les données récoltés
     ├── Code ESP entrée/
     │   └── espEntree/                   # Code C++ / Arduino
     ├── Docker/
     │   └── docker-compose.yml           # Lancement des conteneur de ce projet MQTT / Node-RED / Apache
+    │   └── docker-compose.yml           # Script d'installation de docker et 
     ├── Schéma réseau IOT.png            # Schéma réseau et architecture
     └── README.md                        # Documentation du module
 └── multimédia/
